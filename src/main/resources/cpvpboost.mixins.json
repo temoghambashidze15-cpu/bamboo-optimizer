@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.cpvpboost.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientInvoker",
+    "InstantCrystal"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

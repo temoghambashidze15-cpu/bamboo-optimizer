@@ -1,0 +1,19 @@
+plugins { id 'fabric-loom' version '1.14-SNAPSHOT' }
+
+version = '1.2.0'
+group = 'dev.cpvpboost'
+base { archivesName = 'cpvp-boost' }
+
+repositories {
+    maven { url = 'https://maven.terraformersmc.com/releases/' }
+}
+
+dependencies {
+    modCompileOnly("com.terraformersmc:modmenu:17.0.0-beta.2") { transitive = false }
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+tasks.withType(JavaCompile).configureEach { options.release = 21 }

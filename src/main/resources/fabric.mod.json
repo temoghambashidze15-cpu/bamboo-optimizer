@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "cpvpboost",
+  "version": "1.2.0",
+  "name": "CPvP Boost",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.cpvpboost.CpvpBoost"
+    ],
+    "modmenu": [
+      "dev.cpvpboost.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "cpvpboost.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "java": ">=21"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
